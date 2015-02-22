@@ -9,5 +9,10 @@ For example: http://maps.nyc.gov/crime/js/data.js (not sure if we can harness th
 
 Traffic Data
 -------
-We can use akilism's nice API to get traffice data - https://github.com/akilism/nyc-moving-violations
-These are the violations we care about:
+We can use akilism's nice API to get traffice data - https://github.com/akilism/nyc-moving-violations, this is the API endpoint: http://uturn.wolvesintheserverroom.com/api/precinct/083?year=2013&violation=Speeding
+
+These are the 3 violations we care about:
+Not Giving R of W to Pedes
+Speeding
+Disobey Steady Red Signal
+
