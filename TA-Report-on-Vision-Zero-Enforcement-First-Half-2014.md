@@ -1,0 +1,1 @@
+[TA Report](https://www.transalt.org/sites/default/files/news/reports/2014/FOR%20RELEASE-%206%20Months%20of%20Vision%20Zero%20Enforcement%20Report%20Card%202014.pdf?v=2)
