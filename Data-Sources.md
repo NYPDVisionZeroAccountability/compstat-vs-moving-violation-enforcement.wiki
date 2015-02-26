@@ -1,7 +1,11 @@
 Crime Data
 -------
-The public ComSTAT data (drive.google.com/folderview?id=0B9CQYN9fzgbqUDJqcEIySUY5N28&usp=drive_web) doesn't seem to be by precinct, BUT we can reverse engineer http://maps.nyc.gov/crime/ to get by precinct data. (http://maps.nyc.gov/crime/)
-For example: http://maps.nyc.gov/crime/js/data.js (not sure if we can harness this: https://github.com/tlevine/nyc-crime-map)
+The public ComSTAT data doesn't seem to be by precinct, we are reverse engineering http://maps.nyc.gov/crime/ to get the data by precinct data. (http://maps.nyc.gov/crime/)
+
+After this scrape is complete, I do think this is very valuable API that is hidden behind an obscure source. We will create a nice API for this so people can have programmatic access to the monthly ComSTAT data in the future.
+
+Alternatives:
+https://github.com/tlevine/nyc-crime-map is available but it requires too much tweaking, our needs are very simple
 
 
 Traffic Data
