@@ -7,6 +7,8 @@ After this scrape is complete, I do think this is very a valuable API that is hi
 Alternatives:
 https://github.com/tlevine/nyc-crime-map is available but it requires too much tweaking, our needs are very simple
 
+(There are also data files here: http://small.dada.pink/nyc-crime-map-data/ but they do not get updated)
+
 
 Traffic Data
 -------
@@ -17,3 +19,13 @@ These are the violations we care about:
 2 Speeding  
 3 Disobey Steady Red Signal  
 
+Conditional Fields
+-------
+* murder
+* felony-assault
+* not-giving-right-of-way
+* speeding
+* disobey-steady-red-signal
+* staffing-hours
+
+(all fields are grouped by month and precinct)
