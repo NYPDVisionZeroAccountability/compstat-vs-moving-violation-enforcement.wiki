@@ -27,5 +27,6 @@ Conditional Fields
 * speeding
 * disobey-steady-red-signal
 * staffing-hours
+* fatal-crash
 
 (all fields are grouped by month and precinct)
