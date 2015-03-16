@@ -12,24 +12,74 @@ Month [
 
           
 example:
-[{"month": 10,
+```
+[
+ {"month": 10,
   "precincts":[
      {"id": 100
       "data": [{"type": "murder",
-                "val": 10},
-               {"type": "rape",
+                "val": 20},
+               {"type": "felony-assult",
                 "val": 4},
-               {"type": "fatal-crash",
+               {"type": "not-giving-right-of-way",
                 "val": 5},
+               {"type": "speeding"
+                "val": 40},
+               {"type": "disobey-steady-red-signal"
+                "val": 20},
+               {"type": "fatal-crash"
+                "val": 20},
                {"type": "staffing-hours"
-                "val": 1000},
+                "val": 10000}],
      {"id": 112
       "data": [{"type": "murder",
+                "val": 20},
+               {"type": "felony-assult",
+                "val": 4},
+               {"type": "not-giving-right-of-way",
                 "val": 5},
-               {"type": "rape",
-                "val": 2},
-               {"type": "fatal-crash",
-                "val": 3},
+               {"type": "speeding"
+                "val": 40},
+               {"type": "disobey-steady-red-signal"
+                "val": 20},
+               {"type": "fatal-crash"
+                "val": 20},
                {"type": "staffing-hours"
-                "val": 2300}]
-  ]}]
+                "val": 10000}],
+  ],
+{"month": 11,
+  "precincts":[
+     {"id": 100
+      "data": [{"type": "murder",
+                "val": 22},
+               {"type": "felony-assult",
+                "val": 5},
+               {"type": "not-giving-right-of-way",
+                "val": 6},
+               {"type": "speeding"
+                "val": 42},
+               {"type": "disobey-steady-red-signal"
+                "val": 23},
+               {"type": "fatal-crash"
+                "val": 22},
+               {"type": "staffing-hours"
+                "val": 11000}],
+     {"id": 112
+      "data": [{"type": "murder",
+                "val": 13},
+               {"type": "felony-assult",
+                "val": 3},
+               {"type": "not-giving-right-of-way",
+                "val": 2},
+               {"type": "speeding"
+                "val": 10},
+               {"type": "disobey-steady-red-signal"
+                "val": 7},
+               {"type": "fatal-crash"
+                "val": 10},
+               {"type": "staffing-hours"
+                "val": 8000}],
+  ]}
+ }
+]
+```
