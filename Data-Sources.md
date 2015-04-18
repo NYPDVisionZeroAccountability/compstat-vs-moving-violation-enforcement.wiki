@@ -29,7 +29,8 @@ Data is available at: https://github.com/BetaNYC/budgetBuddyData
     where budget_period = 'EXECUTIVE BUDGET FY14' and
           agency_name = 'POLICE DEPARTMENT' and
           key = 'AMOUNT' and
-          responsibility_center_name like '%PREC%'
+          responsibility_center_name like '%PREC%' and
+          description like '%UNIF%'
     group by responsibility_center_name
     order by sum(value);
 
