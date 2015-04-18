@@ -19,6 +19,20 @@ These are the violations we care about:
 2 Speeding  
 3 Disobey Steady Red Signal  
 
+Budget Data
+-------
+
+Data is available at: https://github.com/BetaNYC/budgetBuddyData
+
+    select responsibility_center_name, sum(value)
+    from 'all'
+    where budget_period = 'EXECUTIVE BUDGET FY14' and
+          agency_name = 'POLICE DEPARTMENT' and
+          key = 'AMOUNT' and
+          responsibility_center_name like '%PREC%'
+    group by responsibility_center_name
+    order by sum(value);
+
 Conditional Fields
 -------
 * murder
